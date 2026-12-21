@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="https://res.cloudinary.com/dzunlgq2p/image/upload/v1797827509/brain-circuit-dark_x1222l.svg#gh-dark-mode-only" width="36" height="36" alt="CodeMind Logo" style="vertical-align: middle; margin-right: 8px; margin-bottom: 4px;" /> <img src="https://res.cloudinary.com/dzunlgq2p/image/upload/v1797827572/brain-circuit_d356hn.svg#gh-light-mode-only" width="36" height="36" alt="CodeMind Logo" style="vertical-align: middle; margin-right: 8px; margin-bottom: 4px;" /> CodeMind
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://res.cloudinary.com/dzunlgq2p/image/upload/v1797827509/brain-circuit-dark_x1222l.svg" /><source media="(prefers-color-scheme: light)" srcset="https://res.cloudinary.com/dzunlgq2p/image/upload/v1797827572/brain-circuit_d356hn.svg" /><img src="https://res.cloudinary.com/dzunlgq2p/image/upload/v1797827572/brain-circuit_d356hn.svg" width="36" height="36" alt="CodeMind Logo" align="middle" style="vertical-align: middle; margin-right: 8px; margin-bottom: 4px;" /></picture> CodeMind
 
 **AI-ready knowledge base for your GitHub repositories**
 
@@ -15,7 +15,9 @@ CodeMind connects to GitHub, indexes source code into a vector database, and pro
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 </div>
+
 ---
+
 ## Table of Contents
 
 1. [Overview](#1-overview)
